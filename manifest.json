@@ -1,0 +1,9 @@
+{
+  "name": "Mi Ulima",
+  "short_name": "MiUlima",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#FF6B35",
+  "theme_color": "#FF6B35",
+  "orientation": "portrait"
+}
